@@ -1,7 +1,7 @@
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey+There!+👋;+I+am+Tejas+Bachhav!;+Nice+To+See+You+Here;&center=true&size=35">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey+There!+👋;+I+am+Tejas!;+Nice+To+See+You+Here;&center=true&size=35">
   </a>
 </h1>
 
